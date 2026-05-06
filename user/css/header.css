@@ -1,0 +1,168 @@
+
+body, ul, li, h2, form, input, button {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.logo img {
+    max-width: 12%;
+    height: auto;
+    font-size: 10px;
+
+
+}
+
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.menu_bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(90deg, #ffffff, #c4d7eb);
+    padding: 15px 30px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.menu_bar .logo {
+    font-size: 28px;
+    color: #fff;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.menu_bar .logo span {
+    color: #ffdd57;
+}
+
+.menu_bar ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.menu_bar ul li {
+    margin: 0 10px;
+    position: relative;
+}
+
+.menu_bar ul li a {
+    text-decoration: none;
+    color: #0e0e0e;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 10px 18px;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.menu_bar ul li a:hover {
+    color: #0056b3;
+    background: #ffdd57;
+    box-shadow: 0 4px 10px rgba(255, 221, 87, 0.3);
+    transform: scale(1.1);
+}
+
+.menu_bar ul li .homeact a {
+    background: #ffdd57;
+    color: #333;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(255, 221, 87, 0.5);
+}
+
+.menu_bar .search-container {
+    display: flex;
+    align-items: center;
+}
+
+
+.menu_bar .user {
+    color: #000000;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.menu_bar ul li:hover .dropdown_menu {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    z-index: 10;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.dropdown_menu ul li a {
+    color: #333;
+    padding: 10px 15px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.dropdown_menu ul li a:hover {
+    background-color: #f4f4f4;
+    border-radius: 5px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .menu_bar {
+        flex-wrap: wrap;
+    }
+
+    .menu_bar ul {
+        flex-direction: column;
+        margin-top: 10px;
+    }
+
+    .menu_bar ul li {
+        margin: 10px 0;
+    }
+
+    .menu_bar .search-container input[type="text"] {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+/* Keyframes for Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* Basic styling for the search box */
+/* .search input {
+    padding: 8px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 210px;
+    transition: width 0.3s ease;
+}
+
+.search input:focus {
+    width: 250px;
+    border-color: #4CAF50;
+    outline: none;
+} */

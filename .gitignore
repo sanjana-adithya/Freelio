@@ -1,0 +1,25 @@
+# Environment & Config
+connection.php
+.env
+*.env
+
+# Uploaded user files (large binary assets)
+Uploads/
+Freelancer/uploads/
+user/uploads/
+Admin/uploads/
+src/uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# PHP cache
+*.cache
